@@ -27,10 +27,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-modal
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-modal social card: the extension name and the \"filter\" badge over the line \"Add interactive popup dialogs to your HTML documents\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-modal: the name over the line 'Build Bootstrap modal dialogs from a div and a shortcode.', with the type filter and shortcode under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-modal social card: the extension name and the \"filter\" badge over the line \"Add interactive popup dialogs to your HTML documents\", beside a dark code window showing document.qmd."
+    image-alt: "Social card for quarto-modal: the name over the line 'Build Bootstrap modal dialogs from a div and a shortcode.', with the type filter and shortcode under a thin line."
   # The Quarto project root is `docs/`, so without this every edit and issue
   # link points at a path one level up from the page it was built for.
   repo-subdir: docs
