@@ -3,6 +3,8 @@
 ## Unreleased
 
 - fix: Walk blocks with `Div:walk` instead of `pandoc.walk_block`, which Quarto 2 does not have.
+- docs: Describe in the schema that a dismiss button gets `btn-close` when it has no label.
+- build: Update the vendored schema checker and validator.
 
 ## 1.6.2 (2026-09-23)
 

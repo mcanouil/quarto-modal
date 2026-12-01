@@ -291,7 +291,7 @@ local function modal(el)
 
   local modal_id = el.identifier ~= '' and el.identifier or unique_modal_id()
 
-  local resolved = checker:attributes(el.attributes, 'modal')
+  local resolved = checker:element(el)
   local raw_size = resolved.size or modal_settings_meta["size"]
   local modal_size = resolve_size(raw_size)
   local modal_backdrop_static = resolved_flag(resolved["backdrop-static"], modal_settings_meta["backdrop-static"])
@@ -299,7 +299,7 @@ local function modal(el)
   local modal_keyboard = resolved_flag(resolved.keyboard, modal_settings_meta["keyboard"])
   -- `centred` declares `aliases: [centered]` in the schema, and this
   -- extension's own attribute list names `centered` too, so both advertise
-  -- the spelling. The merge inside `checker:attributes` moves a
+  -- the spelling. The merge inside `checker:element` moves a
   -- document-written `centered` onto `resolved.centred`, with the declared
   -- spelling winning when both are written (the schema check already names
   -- that conflict), and always empties `resolved.centered`.
