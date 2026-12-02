@@ -449,9 +449,9 @@ local function check_document_options(meta)
   end
 end
 
-return {
+return check.guard(checker, {
   { Meta = check_document_options },
   { Pandoc = get_modal_meta },
   { Div = modal },
   { Link = expand_modal_link }
-}
+})

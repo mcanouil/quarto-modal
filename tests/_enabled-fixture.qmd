@@ -1,0 +1,16 @@
+---
+title: "Enabled fixture"
+format: html
+filters:
+  - modal
+---
+
+Inline context: press {{< modal toggle target=modal-demo label="Inline opener" >}} here.
+
+{{< modal toggle target=modal-demo label="Block opener" >}}
+
+::: {#modal-demo}
+## Demo title
+
+Demo body text.
+:::

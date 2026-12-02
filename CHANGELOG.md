@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- feat: Add the `enabled` option to switch the extension off on a page.
+
 ## 1.6.3 (2026-12-01)
 
 - fix: Walk blocks with `Div:walk` instead of `pandoc.walk_block`, which Quarto 2 does not have.

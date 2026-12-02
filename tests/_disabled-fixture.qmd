@@ -1,0 +1,19 @@
+---
+title: "Disabled fixture"
+format: html
+filters:
+  - modal
+extensions:
+  modal:
+    enabled: false
+---
+
+Inline context: press {{< modal toggle target=modal-demo label="Inline opener" >}} here.
+
+{{< modal toggle target=modal-demo label="Block opener" >}}
+
+::: {#modal-demo}
+## Demo title
+
+Demo body text.
+:::
