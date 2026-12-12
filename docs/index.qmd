@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -59,6 +60,23 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 :::
 
 :::
+
+:::
+
+## See it in action
+
+The clip opens four modals of growing width, and closes them with a button, the cross and the Escape key.
+The pictures show the three sizes after the default.
+
+{{< clip assets/gallery/modal-clip.mp4 poster=assets/gallery/modal-poster.png figcaption="Four modals open and close on a help page." loop >}}
+
+::: {layout-ncol=3}
+
+![Small](assets/gallery/modal-html-small.png){group="html" fig-alt="A narrow dialog titled Small, with a short sentence and a Close button, over the dimmed help page." width="1280" height="800" loading="lazy"}
+
+![Large](assets/gallery/modal-html-large.png){group="html" fig-alt="A wider dialog titled Large, centred over the dimmed help page." width="1280" height="800" loading="lazy"}
+
+![Extra large](assets/gallery/modal-html-xl.png){group="html" fig-alt="The widest dialog, titled Extra large, filling most of the width of the dimmed help page." width="1280" height="800" loading="lazy"}
 
 :::
 

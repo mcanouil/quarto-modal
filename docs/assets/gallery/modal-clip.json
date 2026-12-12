@@ -1,0 +1,5 @@
+{
+  "aria-label": "A help page opens four dialogs of growing width and closes them in three ways.",
+  "description": "The page shows four buttons. The reader selects Open the guide, and a dialog titled Getting started fades in over the page. They close it with its Close button. They select Small, and a narrow dialog opens, and they close it with the cross in its header. They select Large, and a wider dialog opens, and they close it with the Escape key. They select Extra large, which opens the widest dialog, and they close it with its Close button.",
+  "duration": 10.08
+}
