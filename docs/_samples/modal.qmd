@@ -1,0 +1,69 @@
+---
+title: "Help centre"
+format:
+  html:
+    theme: cosmo
+    toc: false
+filters:
+  - modal
+extensions:
+  modal:
+    fade: true
+    centred: true
+---
+
+Open a dialog to read more without leaving the page.
+
+{{< modal toggle target=modal-basic label="Open the guide" >}}
+{{< modal toggle target=modal-small label="Small" classes="btn btn-outline-primary" >}}
+{{< modal toggle target=modal-large label="Large" classes="btn btn-outline-primary" >}}
+{{< modal toggle target=modal-xl label="Extra large" classes="btn btn-outline-primary" >}}
+
+::: {#modal-basic}
+
+## Getting started
+
+The guide opens in a dialog, so the page stays where it was.
+Close it with the button, the cross, the backdrop or <kbd>Esc</kbd>.
+
+---
+
+{{< modal dismiss inside=true label="Close" >}}
+
+:::
+
+::: {#modal-small size=small}
+
+## Small
+
+`size=small` keeps a short message narrow.
+
+---
+
+{{< modal dismiss inside=true label="Close" >}}
+
+:::
+
+::: {#modal-large size=lg}
+
+## Large
+
+`size=lg` gives a table or a form more room.
+
+---
+
+{{< modal dismiss inside=true label="Close" >}}
+
+:::
+
+::: {#modal-xl size=extra-large}
+
+## Extra large
+
+`size=extra-large` fits a wide table or a long form.
+
+---
+
+{{< modal dismiss inside=true label="Close" >}}
+
+:::

@@ -10,6 +10,7 @@ page-layout: full
 title-block-style: none
 toc: false
 anchor-sections: false
+lightbox: auto
 ---
 
 ::: {.atelier-landing}
@@ -62,6 +63,23 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 
 :::
 
+## See it in action
+
+The clip opens four modals of growing width, and closes them with a button, the cross and the Escape key.
+The pictures show the three sizes after the default.
+
+{{< clip assets/gallery/modal-clip.mp4 poster=assets/gallery/modal-poster.png figcaption="Four modals open and close on a help page." autoplay loop >}}
+
+::: {layout-ncol=3}
+
+![Small](assets/gallery/modal-html-small.png){group="html" fig-alt="A narrow dialog titled Small, which reads size=small keeps a short message narrow, with a cross and a Close button, centred over the dimmed help page." width="1280" height="800" loading="lazy"}
+
+![Large](assets/gallery/modal-html-large.png){group="html" fig-alt="A dialog titled Large, about two thirds of the page width, which reads size=lg gives a table or a form more room, with a cross and a Close button, centred over the dimmed help page." width="1280" height="800" loading="lazy"}
+
+![Extra large](assets/gallery/modal-html-xl.png){group="html" fig-alt="The widest dialog, titled Extra large, which spans most of the page width and reads size=extra-large fits a wide table or a long form, with a cross and a Close button, over the dimmed help page." width="1280" height="800" loading="lazy"}
+
+:::
+
 A Bootstrap modal is a dozen nested divs with the right classes, the right `data-bs-` attributes, and the right ARIA wiring.
 Writing that by hand in a Quarto document means writing raw HTML, and losing markdown inside it.
 
@@ -84,6 +102,7 @@ Then write the container and a button that opens it:
 {{{< modal toggle target=modal-hello label="Say hello" >}}}
 
 ::: {#modal-hello}
+
 ## Hello
 
 The body of the modal, written as ordinary markdown.
@@ -95,6 +114,7 @@ Which gives you this:
 {{< modal toggle target=modal-hello label="Say hello" >}}
 
 ::: {#modal-hello}
+
 ## Hello
 
 The body of the modal, written as ordinary markdown.

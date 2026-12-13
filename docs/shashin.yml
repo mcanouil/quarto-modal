@@ -1,0 +1,69 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-modal"
+inputs:
+  - _samples
+  - ../_extensions/modal
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+shots:
+  - name: modal-clip
+    source: _output/modal.html
+    kind: video
+    viewport: {width: 1280, height: 720}
+    aria-label: "A help page opens four dialogs of growing width and closes them in three ways."
+    description: >-
+      The page shows four buttons.
+      The reader selects Open the guide, and a dialog titled Getting started fades in over the page.
+      They close it with its Close button.
+      They select Small, and a narrow dialog opens, and they close it with the cross in its header.
+      They select Large, and a wider dialog opens, and they close it with the Escape key.
+      They select Extra large, which opens the widest dialog, and they close it with its Close button.
+    steps:
+      - wait: 800
+      - click: "[data-bs-target='#modal-basic']"
+      - wait: 1400
+      - click: "#modal-basic .modal-footer .btn"
+      - wait: 700
+      - click: "[data-bs-target='#modal-small']"
+      - wait: 1400
+      - click: "#modal-small .btn-close"
+      - wait: 700
+      - click: "[data-bs-target='#modal-large']"
+      - wait: 1400
+      - press: Escape
+      - wait: 700
+      - click: "[data-bs-target='#modal-xl']"
+      - wait: 1400
+      - click: "#modal-xl .modal-footer .btn"
+      - wait: 800
+  - name: modal-poster
+    source: _output/modal.html
+    kind: html
+    viewport: {width: 1280, height: 720}
+    steps:
+      - click: "[data-bs-target='#modal-basic']"
+      - wait: 1000
+  - name: modal-html-small
+    source: _output/modal.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: "[data-bs-target='#modal-small']"
+      - wait: 1000
+  - name: modal-html-large
+    source: _output/modal.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: "[data-bs-target='#modal-large']"
+      - wait: 1000
+  - name: modal-html-xl
+    source: _output/modal.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+    steps:
+      - click: "[data-bs-target='#modal-xl']"
+      - wait: 1000
