@@ -68,7 +68,7 @@ Install it from your editor with [Quarto Wizard](https://m.canouil.dev/quarto-wi
 The clip opens four modals of growing width, and closes them with a button, the cross and the Escape key.
 The pictures show the three sizes after the default.
 
-{{< clip assets/gallery/modal-clip.mp4 poster=assets/gallery/modal-poster.png figcaption="Four modals open and close on a help page." loop >}}
+{{< clip assets/gallery/modal-clip.mp4 poster=assets/gallery/modal-poster.png figcaption="Four modals open and close on a help page." autoplay loop >}}
 
 ::: {layout-ncol=3}
 
