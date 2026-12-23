@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A call that writes nothing, such as one in Typst or with an unknown button type, no longer shows `?lua-shortcode` on Quarto 2.
+
 ## 1.7.0 (2026-12-02)
 
 - feat: Add the `enabled` option to switch the extension off on a page.

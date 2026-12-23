@@ -1,0 +1,20 @@
+---
+title: "Calls that give an empty result"
+format: html
+---
+
+## Unknown button type
+
+{{< modal unknown >}}
+
+before {{< modal unknown >}} after
+
+## Toggle button
+
+{{< modal toggle target=modal-demo label="Open" >}}
+
+::: {#modal-demo}
+## Demo
+
+Demo body.
+:::

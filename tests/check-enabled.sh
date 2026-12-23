@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
-# Render the fixtures and check that `enabled: false` leaves the page unchanged.
+# Render the fixtures. Check that `enabled: false` leaves the page unchanged,
+# and that a call with an empty result leaves no placeholder.
 set -euo pipefail
 
 cd "$(dirname "$0")"
@@ -27,7 +28,16 @@ if ! grep -q 'Demo body text' _disabled-fixture.html; then
   echo "FAIL: the disabled page lost its div content." >&2
   fail=1
 fi
+# A call with an empty result leaves no placeholder and keeps the sentence.
+if grep -q '?modal' empty-result.html; then
+  echo "FAIL: the empty-result page has a placeholder." >&2
+  fail=1
+fi
+if ! grep -q 'before  *after' empty-result.html; then
+  echo "FAIL: the empty-result page lost the sentence around the call." >&2
+  fail=1
+fi
 if [ "${fail}" -eq 0 ]; then
-  echo "OK: the enabled switch works."
+  echo "OK: the enabled switch and the empty result work."
 fi
 exit "${fail}"
