@@ -32,12 +32,12 @@ local checker = check.new(schema, EXTENSION_NAME)
 --- @param _meta table Pandoc document metadata.
 --- @param _raw_args table Raw arguments.
 --- @param _context table Pandoc context.
---- @return pandoc.RawBlock HTML button or pandoc.Null if invalid.
+--- @return pandoc.RawBlock|table HTML button, or an empty list if the call gives no button.
 local function modal(args, kwargs, _meta, _raw_args, _context)
   checker:call('modal', args, kwargs)
 
   if not quarto.doc.is_format('html:js') or not quarto.doc.has_bootstrap() then
-    return pandoc.Null()
+    return {}
   end
 
   local button_type = #args > 0 and str.stringify(args[1]) or 'toggle'
@@ -78,7 +78,7 @@ local function modal(args, kwargs, _meta, _raw_args, _context)
   if button_html then
     return pandoc.RawBlock('html', button_html)
   else
-    return pandoc.Null()
+    return {}
   end
 end
 

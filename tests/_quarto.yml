@@ -3,3 +3,4 @@ project:
   render:
     - _enabled-fixture.qmd
     - _disabled-fixture.qmd
+    - empty-result.qmd
