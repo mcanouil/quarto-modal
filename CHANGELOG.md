@@ -3,7 +3,7 @@
 ## Unreleased
 
 - fix: A call that writes nothing, such as one in Typst or with an unknown button type, no longer shows `?lua-shortcode` on Quarto 2.
-- fix: Copy the code of a modal one time for each click. Each opening of a modal added one more copy handler.
+- fix: Copy the code of a modal one time for each click. Each opening of a modal added one more copy handler. (#64)
 
 ## 1.7.0 (2026-12-02)
 
