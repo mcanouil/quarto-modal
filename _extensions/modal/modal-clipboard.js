@@ -26,12 +26,16 @@
 
 // General clipboard.js setup for modals
 window.document.addEventListener('DOMContentLoaded', (event) => {
+  // Modals that already have their copy handler
+  const initialisedModals = new WeakSet();
+
   /**
   * Initialise clipboard functionality for any modal
   */
   const initialiseModalClipboard = () => {
-    // Find all modals in the document
-    const modals = document.querySelectorAll('.modal');
+    // Find all modals in the document, except the source code modal of Quarto,
+    // which has its own copy handler
+    const modals = document.querySelectorAll('.modal:not(#quarto-embedded-source-code-modal)');
     
     modals.forEach((modal) => {
       const modalId = modal.getAttribute('id');
@@ -45,6 +49,10 @@ window.document.addEventListener('DOMContentLoaded', (event) => {
       copyButtons.forEach((button) => {
         button.setAttribute('data-in-quarto-modal', modalId);
       });
+      
+      // The handler matches by selector, so it also serves buttons added later
+      if (initialisedModals.has(modal)) return;
+      initialisedModals.add(modal);
       
       console.log(`Initialising clipboard for modal: ${modalId}`);
       
