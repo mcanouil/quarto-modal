@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- fix: A wrong option no longer stops a Quarto 2 build. Both versions now show a warning and write the page. (#67)
+
 ## 1.7.1 (2026-12-30)
 
 - fix: A call that writes nothing, such as one in Typst or with an unknown button type, no longer shows `?lua-shortcode` on Quarto 2.
